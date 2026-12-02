@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f8fa" />
+  <title>Northstar — Market overview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Northstar home"><span class="brand-mark">n</span><span>northstar<span class="brand-dot">.</span></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-item active" href="#overview"><span class="nav-icon">◫</span>Overview</a>
+        <a class="nav-item" href="#markets"><span class="nav-icon">⌁</span>Markets</a>
+        <a class="nav-item" href="#watchlist"><span class="nav-icon">☆</span>Watchlist</a>
+        <a class="nav-item" href="#portfolio"><span class="nav-icon">▤</span>My portfolio</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">✳</div><strong>Make money make sense.</strong><p>A clearer view of your financial world starts here.</p><a href="#markets">Explore markets <span>↗</span></a></div>
+        <button class="profile"><span class="avatar">S</span><span class="profile-copy"><strong>Sam Taylor</strong><small>Personal account</small></span><span class="more">···</span></button>
+      </div>
+    </aside>
+
+    <main id="overview" class="main-content">
+      <header class="topbar">
+        <div class="breadcrumb">Workspace <span>/</span> <strong>Overview</strong></div>
+        <div class="top-actions"><span class="market-status"><i></i> Market snapshot</span><button class="icon-button" aria-label="Notifications">♧<b></b></button><span class="top-avatar">S</span></div>
+      </header>
+      <div class="page-wrap">
+        <section class="welcome-row">
+          <div><div class="eyebrow">WEDNESDAY, DECEMBER 2, 2026</div><h1>Your market overview<span>.</span></h1><p class="subtitle">A little more clarity for the decisions ahead.</p></div>
+          <button class="date-button">◷ <span>Today</span> <span class="chevron">⌄</span></button>
+        </section>
+
+        <section class="summary-grid" aria-label="Market summary">
+          <article class="summary-card index-card"><div class="card-heading"><span>MARKET PULSE</span><span class="live-tag"><i></i> SAMPLE</span></div><div class="index-row"><div><div class="index-name">S&amp;P 500</div><div class="index-value" id="sp-value">6,849.09</div></div><div class="index-change positive" id="sp-change">↗ 0.62%</div></div><div class="sparkline-wrap"><svg class="sparkline" viewBox="0 0 470 78" preserveAspectRatio="none" aria-label="S&P 500 recent trend"><defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5378f6" stop-opacity=".19"/><stop offset="1" stop-color="#5378f6" stop-opacity="0"/></linearGradient></defs><path class="spark-area" d="M0 57 C22 54 25 37 48 43 S75 61 96 48 117 43 139 47 166 28 184 35 204 44 223 31 245 38 265 27 285 39 306 30 326 17 347 24 367 13 387 22 407 9 428 17 446 6 470 9 V78 H0Z"/><path class="spark-line" d="M0 57 C22 54 25 37 48 43 S75 61 96 48 117 43 139 47 166 28 184 35 204 44 223 31 245 38 265 27 285 39 306 30 326 17 347 24 367 13 387 22 407 9 428 17 446 6 470 9"/></svg><div class="chart-labels"><span>9:30 AM</span><span>12:00 PM</span><span>4:00 PM</span></div></div></article>
+          <article class="summary-card"><div class="card-heading">YOUR WATCHLIST <span class="card-symbol">☆</span></div><div class="metric-number" id="watch-count">10 <small>stocks</small></div><div class="metric-note"><span class="note-dot green"></span> Following your favorites</div><a class="card-link" href="#watchlist">View watchlist <span>→</span></a></article>
+          <article class="summary-card gain-card"><div class="card-heading">TOP MOVER TODAY <span class="card-symbol">↗</span></div><div class="metric-number">NVDA</div><div class="mover-line"><span>NVIDIA Corporation</span><strong class="positive">+2.84%</strong></div><div class="mini-bar"><i></i></div><a class="card-link" href="#markets">Explore market movers <span>→</span></a></article>
+        </section>
+
+        <section id="markets" class="stocks-section">
+          <div class="section-heading"><div><div class="eyebrow">A CLOSER LOOK</div><h2>Top 10 stocks</h2><p class="section-sub">A snapshot of some of the most followed names in the market.</p></div><button class="outline-button" id="refresh-button">↻ <span>Refresh prices</span></button></div>
+          <div class="table-tools"><div class="tabs" role="tablist"><button class="tab active" data-filter="all" role="tab">All stocks <span>10</span></button><button class="tab" data-filter="gainers" role="tab">Gainers</button><button class="tab" data-filter="losers" role="tab">Losers</button></div><label class="search-box"><span>⌕</span><input id="stock-search" type="search" placeholder="Search stocks" aria-label="Search stocks"/><kbd>⌘ K</kbd></label><select class="sort-select" id="sort-select" aria-label="Sort stocks"><option value="default">Sort: Popular</option><option value="change-desc">Change: high to low</option><option value="change-asc">Change: low to high</option><option value="price-desc">Price: high to low</option><option value="price-asc">Price: low to high</option></select></div>
+          <div class="table-wrap"><table><thead><tr><th>COMPANY</th><th>PRICE</th><th>CHANGE</th><th>DAY TREND</th><th>MARKET CAP</th><th></th></tr></thead><tbody id="stock-rows"></tbody></table><div class="empty-state" id="empty-state" hidden>No stocks match your search.</div></div>
+          <div class="table-footer"><span>Showing <strong id="showing-count">10</strong> of 10 stocks</span><span class="data-note"><i></i> Indicative demo data · May be delayed</span></div>
+        </section>
+        <footer class="footer"><span>© 2026 Northstar Finance</span><span>Stock prices are illustrative and delayed. For learning, not investing advice.</span><a href="#overview">Back to top ↑</a></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status">Prices are up to date</div>
+  <script src="app.js"></script>
+</body>
+</html>
